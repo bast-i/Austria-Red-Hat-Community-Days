@@ -9,21 +9,12 @@ title: "2025 Red Hat Community & Events"
 <h5> hosted and powered on OpenShift by<a href="https://marketplace.cancom.at/en-US/home"> {{<figure src="CANCOM_Logo_Rot_sRGB.svg" width="100">}}</a> </h5>
 </div>
 
-# 2026 Community Days und Events
+# 2027 Community Days und Events
 
 |<nobr>Datum</nobr>| Veranstaltung | Hinweise | 
 | ------------ | ------------- |--------| 
-| letzter Do. im Monat | **Red Hat Austria & Friends** | Kontakt Thomas Ettenauer tettenau@redhat.com | 
-| 9.12. | 13:00 - 17:00 **36. Openshift Anwendertreffen - <br>OpenShift 5 Special Edition (virtuell)** | Agenda & Anmeldung: [hier](https://www.openshift-anwender.de/2026/11/09/jetzt-anmelden-zum-openshift-anwendertreffen-openshift-5-special-edition/) |
-| 10.12. | 9:00-12:30 **Red Hat OpenShift Virtualization Hands-on Workshop** <br> Location: on-site (ETC, Wien) & remote | Details & Anmeldung: [hier](https://red-hat-austria-events-rh-events.apps.mnp.ocp.services/docs/20261210_OCP-V_Hands-on_1-pager.pdf) |
-| 10.12. | 13:00-17:00 **Red Hat OpenShift Hosted Control Planes Hands-on Workshop** <br> Location: on-site (ETC, Wien) & remote | Details & Anmeldung: [hier](https://red-hat-austria-events-rh-events.apps.mnp.ocp.services/docs/20261210_HCP_HandsOnWorkshop.pdf) |
-
-
-# 2027 Ausblick Community Days und Events
-
-|<nobr>Datum</nobr>| Veranstaltung | Hinweise | 
-| ------------ | ------------- |--------| 
-| letzter Do. im Monat | **Red Hat Austria & Friends** | Kontakt Thomas Ettenauer tettenau@redhat.com | 
+|  | **Vielen Dank an alle Unterstützende und Beitragende 2026!<br>Schöne Feiertage und Alles Gute für 2027!** | | 
+| tbc | **Red Hat Austria & Friends** | Kontakt Thomas Ettenauer tettenau@redhat.com | 
 | 25.2. | **[Cloud-native Meetup @ FH Vorarlberg](https://www.nts.eu/event/cloud-native-meetup-openshift-edition/)**, Dornbirn | |
 | 8.4. | **[38. OpenShift-Anwendertreffen @ TGW](https://www.openshift-anwender.de/)**, Marchtrenk | Anmeldung und Details folgen |
 | 14.4. | **SAVE THE DATE - Ansible Anwendertreffen**, Ort: tbc | Anmeldung und Details folgen |
