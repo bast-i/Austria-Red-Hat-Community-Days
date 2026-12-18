@@ -12,7 +12,7 @@ title: "2025 Red Hat Community & Events"
 # 2027 Community Days und Events
 <div style="text-align:center;">
 <h5> Auf eine engagierte Community in 2027! Danke für Eure aktive Teilnahme! <br>
- {{<figure src="2026-redhat-greeting-a.png" width="600">}} </h5>
+ {{<figure src="2026-redhat-greeting-a.jpg" width="800">}} </h5>
 </div>
 
 |<nobr>Datum</nobr>| Veranstaltung | Hinweise | 
@@ -28,7 +28,7 @@ title: "2025 Red Hat Community & Events"
 | tbc | **[Cloud Native Days Austria 2027](https://cloudnativedays.at/)**, Vienna <br> Konferenzsprache: Englisch |  |
 
 <div style="text-align:center;">
- {{<figure src="2026-redhat-greeting-b.png" width="600">}} </h5>
+ {{<figure src="2026-redhat-greeting-b.jpg" width="800">}} </h5>
 </div>
 
 
