@@ -10,10 +10,13 @@ title: "2025 Red Hat Community & Events"
 </div>
 
 # 2027 Community Days und Events
+<div style="text-align:center;">
+<h5> Auf eine engagierte Community in 2027! Danke für Eure aktive Teilnahme! <br>
+ {{<figure src="2026-redhat-greeting-a.png" width="600">}} </h5>
+</div>
 
 |<nobr>Datum</nobr>| Veranstaltung | Hinweise | 
 | ------------ | ------------- |--------| 
-|  | **Vielen Dank an alle Unterstützende und Beitragende 2026!<br>Schöne Feiertage und Alles Gute für 2027!** | | 
 | tbc | **Red Hat Austria & Friends** | Kontakt Thomas Ettenauer tettenau@redhat.com | 
 | 25.2. | **[Cloud-native Meetup @ FH Vorarlberg](https://www.nts.eu/event/cloud-native-meetup-openshift-edition/)**, Dornbirn | |
 | 8.4. | **[38. OpenShift-Anwendertreffen @ TGW](https://www.openshift-anwender.de/)**, Marchtrenk | Anmeldung und Details folgen |
@@ -23,6 +26,10 @@ title: "2025 Red Hat Community & Events"
 | 17.-18.6. | **[DevConf.CZ](https://www.devconf.info/cz/)**, Brno, Czech Republic <br> Konferenzsprache: Englisch | Call for proposals early December 2026 |
 | September tbc | **[xx. OpenShift Anwendertreffen](https://www.openshift-anwender.de/)** @ ??? | Anmeldung und Details folgen |
 | tbc | **[Cloud Native Days Austria 2027](https://cloudnativedays.at/)**, Vienna <br> Konferenzsprache: Englisch |  |
+
+<div style="text-align:center;">
+ {{<figure src="2026-redhat-greeting-b.png" width="600">}} </h5>
+</div>
 
 
 #
